@@ -1,0 +1,8 @@
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\bin\Debug\BatallaPokemon.exe.config
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\bin\Debug\BatallaPokemon.exe
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\bin\Debug\BatallaPokemon.pdb
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\obj\Debug\BatallaPokemon.csproj.AssemblyReference.cache
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\obj\Debug\BatallaPokemon.csproj.CoreCompileInputs.cache
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\obj\Debug\BatallaPokemon.exe
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\obj\Debug\BatallaPokemon.pdb
+C:\Users\xdand\source\repos\BatallaPokemon\BatallaPokemon\obj\Debug\BatallaPokemon.exe.config
